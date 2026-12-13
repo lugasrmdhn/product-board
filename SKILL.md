@@ -10,6 +10,13 @@ description: >-
 
 规则的正文在 `docs/COMMUNITY_BOARD.md`。商业化阶段仍以 `ROADMAP.md` 为准，当前工程状态以 `HANDOFF.md` 为准。
 
+## House adaptation — how lugas works
+
+- Prerequisite: `docs/COMMUNITY_BOARD.md`, `scripts/feature_signals.py` and the issue templates live in an AutoClip product repo checkout, not in this skill repo. Run from that checkout; if the files are missing, stop and say so instead of reconstructing them from memory.
+- This board tracks the AutoClip product only. Feedback about lugas's channels or his automation service does not go on this board.
+- Never invent vote/reaction counts (the skill already forbids it) — if a signal has no number, report it as uncounted.
+- Writes stay gated on lugas's explicit word, exactly as the skill says; everything else is read-only analysis, reported briefly in Indonesian with the proposed column placement.
+
 ## 先读再动
 
 1. 跑 `python3 scripts/feature_signals.py --days 30 --json`。
